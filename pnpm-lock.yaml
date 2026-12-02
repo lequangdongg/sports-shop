@@ -10,7 +10,7 @@ dependencies:
     version: 4.23.3(next@13.5.2)(react-dom@18.2.0)(react@18.2.0)
   '@googleapis/drive':
     specifier: ^8.3.1
-    version: 8.3.1(encoding@0.1.13)
+    version: 8.3.1(encoding@0.1.14)
   '@headlessui/react':
     specifier: ^1.7.17
     version: 1.7.17(react-dom@18.2.0)(react@18.2.0)
@@ -34,7 +34,7 @@ dependencies:
     version: 2.3.2
   googleapis:
     specifier: ^126.0.1
-    version: 126.0.1(encoding@0.1.13)
+    version: 126.0.1(encoding@0.1.14)
   lodash:
     specifier: ^4.17.21
     version: 4.17.21
@@ -55,7 +55,7 @@ dependencies:
     version: 7.45.4(react@18.2.0)
   react-hot-toast:
     specifier: ^2.4.1
-    version: 2.4.1(csstype@3.1.2)(react-dom@18.2.0)(react@18.2.0)
+    version: 2.4.1(csstype@3.2.4)(react-dom@18.2.0)(react@18.2.0)
   react-select:
     specifier: ^5.7.4
     version: 5.7.4(@types/react@18.2.22)(react-dom@18.2.0)(react@18.2.0)
@@ -84,7 +84,7 @@ devDependencies:
     version: 6.7.4(typescript@5.2.2)
   encoding:
     specifier: ^0.1.13
-    version: 0.1.13
+    version: 0.1.14
   eslint:
     specifier: 8.51.0
     version: 8.51.0
@@ -378,11 +378,11 @@ packages:
     resolution: {integrity: sha512-m0G6wlnhm/AX0H12IOWtK8gASEMffnX08RtKkCgTdHb9JpHKGloI7icFfLg9ZmQeavcvR0PKmzxClyuFPSjKWw==}
     dev: false
 
-  /@googleapis/drive@8.3.1(encoding@0.1.13):
+  /@googleapis/drive@8.3.1(encoding@0.1.14):
     resolution: {integrity: sha512-6uh7cC6nzulB5Q76a4OmWF54pfFmDSy6IdF95DKF8yVJVaO6/CfyRtJJsAKmXOZkXIEs9sZZeSzBd4eXwJMlag==}
     engines: {node: '>=12.0.0'}
     dependencies:
-      googleapis-common: 7.0.0(encoding@0.1.13)
+      googleapis-common: 7.0.0(encoding@0.1.14)
     transitivePeerDependencies:
       - encoding
       - supports-color
@@ -1272,6 +1272,10 @@ packages:
   /csstype@3.1.2:
     resolution: {integrity: sha512-I7K1Uu0MBPzaFKg4nI5Q7Vs2t+3gWWW648spaF+Rg7pI9ds18Ugn+lvg4SHczUdKlHI5LWBXyqfS8+DufyBsgQ==}
 
+  /csstype@3.2.4:
+    resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
+    dev: false
+
   /damerau-levenshtein@1.0.8:
     resolution: {integrity: sha512-sdQSFB7+llfUcQHUQO3+B8ERRj0Oa4w9POWMI/puGtuf7gFywGmkaLCElnudfTiKZV+NvHqL0ifzdrI8Ro7ESA==}
     dev: true
@@ -1380,10 +1384,11 @@ packages:
     resolution: {integrity: sha512-L18DaJsXSUk2+42pv8mLs5jJT2hqFkFE4j21wOmgbUqsZ2hL72NsUU785g9RXgo3s0ZNgVl42TiHp3ZtOv/Vyg==}
     dev: true
 
-  /encoding@0.1.13:
-    resolution: {integrity: sha512-ETBauow1T35Y/WZMkio9jiM0Z5xjHHmJ4XmjZOq1l/dXz3lr2sRn87nJy20RupqSh1F2m3HHPSp8ShIPQJrJ3A==}
+  /encoding@0.1.14:
+    resolution: {integrity: sha512-pqH+jIxIhwX5U4w+Tnu3jjowTo5QTACbqef2C5Cw2RhApr7COQqgnai53u8VbtqjWRcSoAcTf7uZ62dO5kC8Iw==}
+    engines: {node: '>=20.0.0'}
     dependencies:
-      iconv-lite: 0.6.3
+      iconv-lite: 0.7.3
 
   /enhanced-resolve@5.15.0:
     resolution: {integrity: sha512-LXYT42KJ7lpIKECr2mAXIaMldcNCh/7E0KBKOu4KSfkHmP+mZmSs+8V5gBAqisWBy0OO4W5Oyys0GO1Y8KtdKg==}
@@ -1909,24 +1914,24 @@ packages:
     resolution: {integrity: sha512-xckBUXyTIqT97tq2x2AMb+g163b5JFysYk0x4qxNFwbfQkmNZoiRHb6sPzI9/QV33WeuvVYBUIiD4NzNIyqaRQ==}
     dev: true
 
-  /gaxios@6.1.0(encoding@0.1.13):
+  /gaxios@6.1.0(encoding@0.1.14):
     resolution: {integrity: sha512-EIHuesZxNyIkUGcTQKQPMICyOpDD/bi+LJIJx+NLsSGmnS7N+xCLRX5bi4e9yAu9AlSZdVq+qlyWWVuTh/483w==}
     engines: {node: '>=14'}
     dependencies:
       extend: 3.0.2
       https-proxy-agent: 7.0.1
       is-stream: 2.0.1
-      node-fetch: 2.7.0(encoding@0.1.13)
+      node-fetch: 2.7.0(encoding@0.1.14)
     transitivePeerDependencies:
       - encoding
       - supports-color
     dev: false
 
-  /gcp-metadata@6.0.0(encoding@0.1.13):
+  /gcp-metadata@6.0.0(encoding@0.1.14):
     resolution: {integrity: sha512-Ozxyi23/1Ar51wjUT2RDklK+3HxqDr8TLBNK8rBBFQ7T85iIGnXnVusauj06QyqCXRFZig8LZC+TUddWbndlpQ==}
     engines: {node: '>=14'}
     dependencies:
-      gaxios: 6.1.0(encoding@0.1.13)
+      gaxios: 6.1.0(encoding@0.1.14)
       json-bigint: 1.0.0
     transitivePeerDependencies:
       - encoding
@@ -2029,23 +2034,23 @@ packages:
       slash: 3.0.0
     dev: true
 
-  /goober@2.1.13(csstype@3.1.2):
+  /goober@2.1.13(csstype@3.2.4):
     resolution: {integrity: sha512-jFj3BQeleOoy7t93E9rZ2de+ScC4lQICLwiAQmKMg9F6roKGaLSHoCDYKkWlSafg138jejvq/mTdvmnwDQgqoQ==}
     peerDependencies:
       csstype: ^3.0.10
     dependencies:
-      csstype: 3.1.2
+      csstype: 3.2.4
     dev: false
 
-  /google-auth-library@9.0.0(encoding@0.1.13):
+  /google-auth-library@9.0.0(encoding@0.1.14):
     resolution: {integrity: sha512-IQGjgQoVUAfOk6khqTVMLvWx26R+yPw9uLyb1MNyMQpdKiKt0Fd9sp4NWoINjyGHR8S3iw12hMTYK7O8J07c6Q==}
     engines: {node: '>=14'}
     dependencies:
       base64-js: 1.5.1
       ecdsa-sig-formatter: 1.0.11
-      gaxios: 6.1.0(encoding@0.1.13)
-      gcp-metadata: 6.0.0(encoding@0.1.13)
-      gtoken: 7.0.1(encoding@0.1.13)
+      gaxios: 6.1.0(encoding@0.1.14)
+      gcp-metadata: 6.0.0(encoding@0.1.14)
+      gtoken: 7.0.1(encoding@0.1.14)
       jws: 4.0.0
       lru-cache: 6.0.0
     transitivePeerDependencies:
@@ -2053,13 +2058,13 @@ packages:
       - supports-color
     dev: false
 
-  /googleapis-common@7.0.0(encoding@0.1.13):
+  /googleapis-common@7.0.0(encoding@0.1.14):
     resolution: {integrity: sha512-58iSybJPQZ8XZNMpjrklICefuOuyJ0lMxfKmBqmaC0/xGT4SiOs4BE60LAOOGtBURy1n8fHa2X2YUNFEWWbXyQ==}
     engines: {node: '>=14.0.0'}
     dependencies:
       extend: 3.0.2
-      gaxios: 6.1.0(encoding@0.1.13)
-      google-auth-library: 9.0.0(encoding@0.1.13)
+      gaxios: 6.1.0(encoding@0.1.14)
+      google-auth-library: 9.0.0(encoding@0.1.14)
       qs: 6.11.2
       url-template: 2.0.8
       uuid: 9.0.0
@@ -2068,12 +2073,12 @@ packages:
       - supports-color
     dev: false
 
-  /googleapis@126.0.1(encoding@0.1.13):
+  /googleapis@126.0.1(encoding@0.1.14):
     resolution: {integrity: sha512-4N8LLi+hj6ytK3PhE52KcM8iSGhJjtXnCDYB4fp6l+GdLbYz4FoDmx074WqMbl7iYMDN87vqD/8drJkhxW92mQ==}
     engines: {node: '>=14.0.0'}
     dependencies:
-      google-auth-library: 9.0.0(encoding@0.1.13)
-      googleapis-common: 7.0.0(encoding@0.1.13)
+      google-auth-library: 9.0.0(encoding@0.1.14)
+      googleapis-common: 7.0.0(encoding@0.1.14)
     transitivePeerDependencies:
       - encoding
       - supports-color
@@ -2092,11 +2097,11 @@ packages:
     resolution: {integrity: sha512-EtKwoO6kxCL9WO5xipiHTZlSzBm7WLT627TqC/uVRd0HKmq8NXyebnNYxDoBi7wt8eTWrUrKXCOVaFq9x1kgag==}
     dev: true
 
-  /gtoken@7.0.1(encoding@0.1.13):
+  /gtoken@7.0.1(encoding@0.1.14):
     resolution: {integrity: sha512-KcFVtoP1CVFtQu0aSk3AyAt2og66PFhZAlkUOuWKwzMLoulHXG5W5wE5xAnHb+yl3/wEFoqGW7/cDGMU8igDZQ==}
     engines: {node: '>=14.0.0'}
     dependencies:
-      gaxios: 6.1.0(encoding@0.1.13)
+      gaxios: 6.1.0(encoding@0.1.14)
       jws: 4.0.0
     transitivePeerDependencies:
       - encoding
@@ -2166,8 +2171,8 @@ packages:
     hasBin: true
     dev: true
 
-  /iconv-lite@0.6.3:
-    resolution: {integrity: sha512-4fCk79wshMdzMp2rH06qWrJE4iolqLhCUH+OiuIgU++RB0+94NlDL81atO7GX55uUKueo0txHNtvEyI6D7WdMw==}
+  /iconv-lite@0.7.3:
+    resolution: {integrity: sha512-IKXpvIzjnC9XTAUbVBcMfGS0EPaIXtW6v+zr+RRp+hqULEpo0owZax6wyRwPOJbWbzjYspQwusTsfVr0ifh4uQ==}
     engines: {node: '>=0.10.0'}
     dependencies:
       safer-buffer: 2.1.2
@@ -2647,7 +2652,7 @@ packages:
     resolution: {integrity: sha512-VzW+TAk2wE4X9maiKMlT+GsPU4OMmR1U9CrHSmd3DFLn2IcZ9VJ6M6BBugGfYUnPCLSYxXdZy17M0BEJyhUTwg==}
     dev: false
 
-  /node-fetch@2.7.0(encoding@0.1.13):
+  /node-fetch@2.7.0(encoding@0.1.14):
     resolution: {integrity: sha512-c4FRfUm/dbcWZ7U+1Wq0AwCyFL+3nt2bEw05wfxSz+DWpWsitgmSgYmy2dQdWyKC1694ELPqMs/YzUSNozLt8A==}
     engines: {node: 4.x || >=6.0.0}
     peerDependencies:
@@ -2656,7 +2661,7 @@ packages:
       encoding:
         optional: true
     dependencies:
-      encoding: 0.1.13
+      encoding: 0.1.14
       whatwg-url: 5.0.0
     dev: false
 
@@ -2967,14 +2972,14 @@ packages:
       react: 18.2.0
     dev: false
 
-  /react-hot-toast@2.4.1(csstype@3.1.2)(react-dom@18.2.0)(react@18.2.0):
+  /react-hot-toast@2.4.1(csstype@3.2.4)(react-dom@18.2.0)(react@18.2.0):
     resolution: {integrity: sha512-j8z+cQbWIM5LY37pR6uZR6D4LfseplqnuAO4co4u8917hBUvXlEqyP1ZzqVLcqoyUesZZv/ImreoCeHVDpE5pQ==}
     engines: {node: '>=10'}
     peerDependencies:
       react: '>=16'
       react-dom: '>=16'
     dependencies:
-      goober: 2.1.13(csstype@3.1.2)
+      goober: 2.1.13(csstype@3.2.4)
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
     transitivePeerDependencies:
